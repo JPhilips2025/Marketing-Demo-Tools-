@@ -1,4 +1,6 @@
 @echo off
 REM Launch Coronary Education Marketing Calendar & Demo Tool Dashboard
-REM Opens the dashboard in your default browser
-start "" "%~dp0index.html"
+cd /d "%~dp0"
+echo Starting dashboard...
+start /b cmd /c "timeout /t 2 /nobreak >nul && start http://localhost:4173"
+npm run preview
