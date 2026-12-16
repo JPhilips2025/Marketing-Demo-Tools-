@@ -470,6 +470,37 @@ const CALENDAR_EVENTS = [
     }
 ];
 
+// 2026 events imported from the Education & Events Calendar. Operational shipping
+// details, personal contacts, and tracking numbers are deliberately not included.
+CALENDAR_EVENTS.unshift(
+    { id: 'sp-2026-arch-hawaii', title: 'ARCH Hawaii', date: '2026-01-12', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'ARCH program attendees', owner: 'Events Team', notes: '15 tablets, 1 SyncVision system, pop-up banners and tablecloths allocated.', status: 'completed' },
+    { id: 'sp-2026-pit-pv-ivus', title: 'PIT Fellows – PV IVUS Workshop', date: '2026-02-19', time: '09:00', duration: 480, type: 'training', tool: 'ivus-sim', audience: 'PIT fellows', owner: 'Education & Training Team', notes: '10 tablets scheduled for the workshop.', status: 'completed' },
+    { id: 'sp-2026-pit-pci-ny', title: 'PIT Fellows – PCI Planning, New York', date: '2026-02-24', time: '09:00', duration: 480, type: 'training', tool: 'pci-simulator', audience: 'PIT fellows', owner: 'Education & Training Team', notes: 'Tablets, 5 SyncVision systems, 2 VR units, pop-ups and tablecloths allocated.', status: 'completed' },
+    { id: 'sp-2026-cv-ivus-workshop', title: 'CV IVUS Workshop', date: '2026-02-28', time: '09:00', duration: 480, type: 'training', tool: 'ivus-sim', audience: 'CV workshop attendees', owner: 'Education & Training Team', notes: '30 tablets scheduled for onsite use.', status: 'completed' },
+    { id: 'sp-2026-pit-pci-scottsdale', title: 'PIT PCI Planning Excellence – Scottsdale', date: '2026-03-12', time: '09:00', duration: 480, type: 'training', tool: 'pci-simulator', audience: 'PIT program attendees', owner: 'Education & Training Team', notes: 'PCI planning education program.', status: 'completed' },
+    { id: 'sp-2026-acc', title: 'ACC 2026', date: '2026-03-28', time: '09:00', duration: 480, type: 'conference', tool: 'azurion-demo', audience: 'ACC attendees', owner: 'Conference Team', notes: 'Conference demo presence.', status: 'completed' },
+    { id: 'sp-2026-arch-symposium', title: 'ARCH Symposium', date: '2026-04-07', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'ARCH symposium attendees', owner: 'Events Team', notes: 'Tablets, 5 SyncVision systems and marketing materials allocated.', status: 'completed' },
+    { id: 'sp-2026-dallas-nsm', title: 'Dallas NSM', date: '2026-04-14', time: '09:00', duration: 480, type: 'conference', tool: 'azurion-demo', audience: 'NSM attendees', owner: 'Events Team', notes: 'National sales meeting.', status: 'completed' },
+    { id: 'sp-2026-pnec', title: 'PNEC – Seattle', date: '2026-04-21', time: '09:00', duration: 480, type: 'conference', tool: 'azurion-demo', audience: 'PNEC attendees', owner: 'Events Team', notes: 'Education and events calendar entry.', status: 'completed' },
+    { id: 'sp-2026-pit-graduation', title: 'PIT Graduation Program', date: '2026-04-28', time: '09:00', duration: 480, type: 'training', tool: 'pci-simulator', audience: 'PIT graduates', owner: 'Education & Training Team', notes: 'All tablets, SyncVision systems, pop-ups and tablecloths allocated.', status: 'completed' },
+    { id: 'sp-2026-crf-pit', title: 'CRF (PIT)', date: '2026-05-12', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'CRF program attendees', owner: 'Events Team', notes: '20 tablets and all SyncVision systems allocated.', status: 'completed' },
+    { id: 'sp-2026-ncvh-pit', title: 'NCVH (PIT)', date: '2026-05-22', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'NCVH attendees', owner: 'Events Team', notes: '20 tablets and pop-up banners allocated.', status: 'completed' },
+    { id: 'sp-2026-baystate-pit', title: 'Baystate (PIT)', date: '2026-05-29', time: '09:00', duration: 480, type: 'training', tool: 'ivus-sim', audience: 'Baystate program attendees', owner: 'Education & Training Team', notes: '20 tablets and pop-up banners allocated.', status: 'completed' },
+    { id: 'sp-2026-hypervue', title: 'HyperVue Training', date: '2026-07-13', time: '09:00', duration: 480, type: 'training', tool: 'azurion-demo', audience: 'HyperVue training attendees', owner: 'Education & Training Team', notes: 'Education and events calendar entry.', status: 'completed' },
+    { id: 'sp-2026-cict', title: 'CICT 2026', date: '2026-07-20', time: '09:00', duration: 480, type: 'conference', tool: 'azurion-demo', audience: 'CICT attendees', owner: 'Conference Team', notes: '2 tablets and 2 laptops allocated for the Philips booth.', status: 'completed' },
+    { id: 'sp-2026-pit-pci-west', title: 'PIT PCI Planning Excellence – West', date: '2026-08-13', time: '09:00', duration: 480, type: 'training', tool: 'pci-simulator', audience: 'PIT program attendees', owner: 'Education & Training Team', notes: 'All tablets, laptops and banners allocated.', status: 'confirmed' },
+    { id: 'sp-2026-pit-i360', title: 'PIT Intervention360', date: '2026-08-20', time: '09:00', duration: 480, type: 'hands-on', tool: 'coronary-suite', audience: 'PIT program attendees', owner: 'Education & Training Team', notes: 'All tablets, laptops and banners allocated.', status: 'confirmed' },
+    { id: 'sp-2026-ir-iep', title: 'Interventional Radiology IEP Conference', date: '2026-08-25', time: '09:00', duration: 480, type: 'conference', tool: 'azurion-demo', audience: 'IR IEP conference attendees', owner: 'Conference Team', notes: 'Tablets, remaining laptops and banners allocated.', status: 'confirmed' },
+    { id: 'sp-2026-detroit-bootcamp', title: 'Detroit Bootcamp', date: '2026-08-26', time: '09:00', duration: 480, type: 'hands-on', tool: 'pci-simulator', audience: 'Detroit Bootcamp attendees', owner: 'Education & Training Team', notes: '12 CV tablets, 5 laptops, 1 PIT banner and 1 tablecloth allocated.', status: 'confirmed' },
+    { id: 'sp-2026-dallas-pci', title: 'Dallas PCI', date: '2026-09-10', time: '09:00', duration: 480, type: 'conference', tool: 'pci-simulator', audience: 'Dallas PCI attendees', owner: 'Shaun Simmons / Doreen Paquette', notes: 'All tablets (arrive 9/10) and all SyncVision laptops. Venue: The Renaissance Dallas at Plano Legacy West Hotel, 6007 Legacy Drive, Plano, TX 75024. Attn: Shaun Simmons/Doreen Paquette – Dallas PCI; Philips.', status: 'confirmed' },
+    { id: 'sp-2026-pit-ivus-miami', title: 'PIT IVUS Bootcamp – Miami', date: '2026-09-17', time: '09:00', duration: 480, type: 'hands-on', tool: 'ivus-sim', audience: 'PIT Bootcamp attendees', owner: 'Education & Training Team', notes: 'All tablets allocated; equipment transitions to NYEVS after the event.', status: 'confirmed' },
+    { id: 'sp-2026-nyevs', title: 'NYEVS', date: '2026-09-21', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'NYEVS attendees', owner: 'Conference Team', notes: '20 tablets scheduled from the Miami program.', status: 'confirmed' },
+    { id: 'sp-2026-i360-houston', title: 'PIT Intervention360 – Houston', date: '2026-10-08', time: '09:00', duration: 480, type: 'hands-on', tool: 'coronary-suite', audience: 'PIT program attendees', owner: 'Education & Training Team', notes: '20 tablets and all laptops allocated.', status: 'confirmed' },
+    { id: 'sp-2026-tct', title: 'TCT', date: '2026-10-31', time: '09:00', duration: 480, type: 'conference', tool: 'azurion-demo', audience: 'TCT attendees', owner: 'Conference Team', notes: 'Conference demo presence.', status: 'confirmed' },
+    { id: 'sp-2026-arch-elite', title: 'ARCH ELITE', date: '2026-11-19', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'ARCH ELITE attendees', owner: 'Events Team', notes: '20 tablets and all laptops allocated.', status: 'confirmed' },
+    { id: 'sp-2026-scai-fall-fellows', title: 'SCAI Fall Fellows', date: '2026-12-08', time: '09:00', duration: 480, type: 'conference', tool: 'ivus-sim', audience: 'SCAI Fall Fellows attendees', owner: 'Conference Team', notes: '20 tablets and all laptops allocated.', status: 'confirmed' }
+);
+
 // ============================================================
 // Demo Activity Trend Data (monthly)
 // ============================================================
@@ -593,3 +624,5 @@ function getToolName(toolId) {
     const tool = DEMO_TOOLS.find(t => t.id === toolId);
     return tool ? tool.name : '';
 }
+
+export { DATA_SOURCE_URL, DEMO_TOOLS, CALENDAR_EVENTS, DEMO_TREND_DATA, formatDate, formatTime, getToolName };
